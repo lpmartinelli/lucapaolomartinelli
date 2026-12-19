@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Luca Paolo Martinelli</title>
+<meta name="claude:search" content="Home page di un sito personale per un infermiere di emergenza, formatore, relatore e co-founder di una piattaforma di formazione. Si apre con un grande tracciato ECG su carta millimetrata rosa, poi una breve presentazione, tre aree di attività e i contatti. Sito vetrina, pagina personale, biglietto da visita online.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#12100f);--ink:light-dark(#151312,#f3efed);--mute:light-dark(#5b5552,#b3aba7);--paper:light-dark(#fdeeee,#22191a);--grid:light-dark(#f5c4c4,#4a2c2e);--grid2:light-dark(#eaa0a0,#6b3a3d);--red:light-dark(#d4231b,#ff5a4f);--line:light-dark(#e7e2df,#2e2927);--card:light-dark(#f7f5f4,#1b1817)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:72px;scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 Inter,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:Archivo,Inter,sans-serif;line-height:1.05;margin:0}
+h2{font-size:clamp(30px,4vw,44px);font-weight:800}
+a{color:inherit}
+.band{padding-block:clamp(40px,6vw,88px);padding-inline:max(5vw,16px)}
+.wrap{max-width:1180px;margin:0 auto}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+
+<style>
+nav{position:sticky;top:0;z-index:5;background:color-mix(in srgb,var(--bg) 92%,transparent);backdrop-filter:blur(8px);border-bottom:1px solid var(--line);padding-inline:max(5vw,16px)}
+nav .wrap{display:flex;align-items:center;justify-content:space-between;gap:16px;min-height:64px}
+nav .logo{font:800 18px Archivo,sans-serif;text-decoration:none;display:flex;align-items:center;gap:10px;flex:none}
+nav .logo span{display:inline-grid;place-items:center;width:34px;height:34px;border-radius:8px;background:var(--red);color:#fff;font-size:14px}
+nav ul{list-style:none;margin:0;padding:0;display:flex;gap:2px}
+nav ul a{display:block;padding:10px 12px;border-radius:8px;text-decoration:none;font-weight:500;font-size:15px;color:var(--mute);white-space:nowrap}
+nav ul a:hover,nav ul a:focus-visible{color:var(--ink);background:var(--card)}
+@media(max-width:620px){nav ul{display:none}}
+</style>
+<nav aria-label="Navigazione principale">
+  <div class="wrap">
+    <a class="logo" href="#top"><span>LPM</span>Luca Paolo Martinelli</a>
+    <ul>
+      <li><a href="#chi-sono">Chi sono</a></li>
+      <li><a href="#cosa-faccio">Cosa faccio</a></li>
+      <li><a href="#contatti">Contatti</a></li>
+    </ul>
+  </div>
+</nav>
+
+<style>
+.hero{background:var(--paper);position:relative;overflow:hidden;padding-bottom:0}
+.hero .wrap{display:grid;gap:clamp(22px,3.5vw,36px)}
+.hero h1{font-size:clamp(42px,7.5vw,84px);font-weight:800;letter-spacing:-.02em}
+.roles{display:flex;flex-wrap:wrap;gap:8px;margin:0;padding:0;list-style:none}
+.roles li{background:var(--bg);border:1px solid var(--grid2);border-radius:999px;padding:6px 14px;font-weight:600;font-size:15px}
+.roles li:first-child{background:var(--red);border-color:var(--red);color:#fff}
+.lead{font-size:clamp(19px,2.2vw,23px);max-width:620px;margin:0;line-height:1.45}
+.strip{position:relative;margin-inline:calc(-1*max(5vw,16px));height:clamp(200px,30vw,320px);border-top:2px solid var(--grid2);
+ background-image:linear-gradient(var(--grid2) 1px,transparent 1px),linear-gradient(90deg,var(--grid2) 1px,transparent 1px),linear-gradient(var(--grid) 1px,transparent 1px),linear-gradient(90deg,var(--grid) 1px,transparent 1px);
+ background-size:50px 50px,50px 50px,10px 10px,10px 10px;background-position:-1px -1px}
+.strip svg{position:absolute;inset:0;width:100%;height:100%}
+.strip .trace{fill:none;stroke:var(--red);stroke-width:3;stroke-linejoin:round;stroke-linecap:round}
+.strip .lbl{position:absolute;left:max(5vw,16px);top:14px;font:600 13px Inter,sans-serif;color:var(--red);background:var(--paper);padding:2px 8px;border-radius:4px}
+.strip .lbl2{left:auto;right:max(5vw,16px)}
+.sweep{position:absolute;top:0;bottom:0;width:16%;background:linear-gradient(90deg,transparent,var(--paper));animation:sw 5s linear infinite}
+@keyframes sw{from{left:-16%}to{left:100%}}
+</style>
+<header class="band hero" id="top">
+  <div class="wrap">
+    <h1>Luca Paolo<br>Martinelli</h1>
+    <ul class="roles">
+      <li>Infermiere di emergenza</li>
+      <li>Formatore</li>
+      <li>Relatore</li>
+      <li>Co-founder di EMSy</li>
+    </ul>
+    <p class="lead">Lavoro dove i minuti contano: sul territorio, in aula con chi impara a intervenire e nello sviluppo di strumenti digitali per chi fa emergenza.</p>
+    <div class="strip" aria-hidden="true">
+      <span class="lbl">II · 25 mm/s</span><span class="lbl lbl2">FC 72</span>
+      <svg id="ecg" preserveAspectRatio="none"><path class="trace" id="trace"/></svg>
+      <div class="sweep"></div>
+    </div>
+  </div>
+</header>
+
+<style>
+.about .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.6fr);gap:clamp(24px,5vw,72px);align-items:start}
+.about p{margin:0 0 1em;max-width:62ch;font-size:18px}
+.about p:last-child{margin:0}
+@media(max-width:760px){.about .wrap{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band about" id="chi-sono">
+  <div class="wrap">
+    <h2>Chi sono</h2>
+    <div>
+      <p>Sono un infermiere e da sempre lavoro nell'emergenza-urgenza in Valle d'Aosta, tra pronto soccorso, centrale operativa e ambulanza.</p>
+      <p>Accanto al lavoro sul campo insegno: credo che la differenza, in un intervento, la faccia la preparazione di chi arriva per primo.</p>
+      <p>Negli ultimi anni mi occupo anche di tecnologia, per portare strumenti digitali e intelligenza artificiale al servizio dei professionisti dell'emergenza, e ne parlo come relatore a congressi ed eventi formativi.</p>
+    </div>
+  </div>
+</section>
+
+<style>
+.do{background:var(--card)}
+.do h2{margin-bottom:clamp(24px,4vw,40px)}
+.grid3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
+.grid3 article{background:var(--bg);border-radius:14px;padding:clamp(22px,3vw,32px);border:1px solid var(--line)}
+.grid3 svg{width:48px;height:48px;margin-bottom:18px;color:var(--red)}
+.grid3 h3{font-size:22px;margin-bottom:10px}
+.grid3 p{margin:0;color:var(--mute);font-size:16px}
+@media(max-width:860px){.grid3{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band do" id="cosa-faccio">
+  <div class="wrap">
+    <h2>Cosa faccio</h2>
+    <div class="grid3" id="cards"></div>
+  </div>
+</section>
+
+<style>
+.contact{background:var(--red);color:#fff}
+.contact .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(24px,5vw,64px);align-items:center}
+.contact p{margin:12px 0 0;font-size:18px;opacity:.92;max-width:44ch}
+.links{display:grid;gap:12px}
+.links a{display:flex;justify-content:space-between;align-items:center;gap:16px;padding:18px 22px;border-radius:12px;background:#fff;color:#151312;text-decoration:none;font-weight:600;min-height:44px}
+.links a small{display:block;font-weight:500;color:#5b5552;font-size:14px;overflow-wrap:anywhere}
+.links a:hover,.links a:focus-visible{outline:3px solid #151312;outline-offset:2px}
+.links a span:last-child{font-size:22px}
+@media(max-width:760px){.contact .wrap{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band contact" id="contatti">
+  <div class="wrap">
+    <div>
+      <h2>Contatti</h2>
+      <p>Per corsi, collaborazioni o per parlare di EMSy, scrivimi.</p>
+    </div>
+    <div class="links">
+      <a href="mailto:lucapaolomartinelli@gmail.com"><span>Email<small>lucapaolomartinelli@gmail.com</small></span><span>→</span></a>
+      <a href="https://www.linkedin.com/in/lucapaolomartinelli"><span>LinkedIn<small>linkedin.com/in/lucapaolomartinelli</small></span><span>→</span></a>
+      <a href="https://www.emsy.io/it/about/luca"><span>EMSy<small>emsy.io</small></span><span>→</span></a>
+    </div>
+  </div>
+</section>
+
+<style>
+footer{padding:28px max(5vw,16px);font-size:14px;color:var(--mute);border-top:1px solid var(--line)}
+footer .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
+</style>
+<footer>
+  <div class="wrap">
+    <span>© <span id="y">2026</span> Luca Paolo Martinelli</span>
+    <span>lucapaolomartinelli.it</span>
+  </div>
+</footer>
+
+<script>
+{
+  const icons={
+    amb:'<svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linejoin="round"><path d="M4 32V16h22l6 8h8l4 6v2"/><path d="M4 32h40"/><circle cx="13" cy="34" r="4" fill="var(--bg)"/><circle cx="35" cy="34" r="4" fill="var(--bg)"/><path d="M13 20v8M9 24h8"/></svg>',
+    edu:'<svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linejoin="round"><path d="M24 40s-14-8-14-19a8 8 0 0 1 14-5 8 8 0 0 1 14 5c0 11-14 19-14 19z"/><path d="M12 24h7l3-5 4 10 3-5h7"/></svg>',
+    app:'<svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linejoin="round"><rect x="12" y="4" width="24" height="40" rx="4"/><path d="M20 38h8"/><path d="M16 22h5l2-4 3 8 2-4h4"/></svg>'
+  };
+  const cards=[
+    {i:'amb',t:'Emergenza',d:'Infermiere nel sistema di emergenza-urgenza: pronto soccorso, centrale operativa 118 e soccorso in ambulanza.'},
+    {i:'edu',t:'Formazione',d:'Direttore e istruttore Italian Resuscitation Council. Corsi pratici di rianimazione e trauma per sanitari e non sanitari.'},
+    {i:'app',t:'Innovazione',d:'Co-founder di EMSy, piattaforma di formazione e informazione per i professionisti dell\'emergenza. Mi interesso di AI a supporto delle decisioni cliniche.'}
+  ];
+  document.getElementById('cards').innerHTML=cards.map(c=>`<article>${icons[c.i]}<h3>${c.t}</h3><p>${c.d}</p></article>`).join('');
+  document.getElementById('y').textContent=new Date().getFullYear();
+
+  const svg=document.getElementById('ecg'),tr=document.getElementById('trace');
+  const beat=[[0,0],[.08,0],[.12,-.08],[.16,0],[.22,0],[.24,.06],[.27,-.95],[.30,.28],[.33,0],[.45,0],[.52,-.16],[.60,0],[1,0]];
+  const draw=()=>{
+    const w=svg.clientWidth,h=svg.clientHeight;if(!w)return;
+    svg.setAttribute('viewBox',`0 0 ${w} ${h}`);
+    const bw=Math.max(170,Math.min(260,w/4)),mid=h*.6,amp=h*.62;let d='',x=-bw*.3;
+    while(x<w+bw){for(const [px,py] of beat){d+=(d?'L':'M')+(x+px*bw).toFixed(1)+' '+(mid+py*amp).toFixed(1)}x+=bw}
+    tr.setAttribute('d',d);
+  };
+  const ro=new ResizeObserver(draw);ro.observe(svg);draw();
+}
+</script>
+</body>
+</html>
