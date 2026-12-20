@@ -1,0 +1,49 @@
+<header class="band hero" id="top">
+  <div class="wrap">
+    <h1>Luca Paolo<br>Martinelli</h1>
+    <ul class="roles">
+      <li>Infermiere di emergenza</li>
+      <li>Formatore</li>
+      <li>Relatore</li>
+      <li>Co-founder di EMSy</li>
+    </ul>
+    <p class="lead">Lavoro dove i minuti contano: sul territorio, in aula con chi impara a intervenire e nello sviluppo di strumenti digitali per chi fa emergenza.</p>
+    <div class="strip" aria-hidden="true">
+      <span class="lbl">II · 25 mm/s</span><span class="lbl lbl2">FC 72</span>
+      <svg id="ecg" preserveAspectRatio="none"><path class="trace" id="trace"/></svg>
+      <div class="sweep"></div>
+    </div>
+  </div>
+</header>
+
+<style>
+.hero{background:var(--paper);position:relative;overflow:hidden;padding-bottom:0}
+.hero .wrap{display:grid;gap:clamp(22px,3.5vw,36px)}
+.hero h1{font-size:clamp(42px,7.5vw,84px);font-weight:800;letter-spacing:-.02em}
+.roles{display:flex;flex-wrap:wrap;gap:8px;margin:0;padding:0;list-style:none}
+.roles li{background:var(--bg);border:1px solid var(--grid2);border-radius:999px;padding:6px 14px;font-weight:600;font-size:15px}
+.roles li:first-child{background:var(--red);border-color:var(--red);color:#fff}
+.lead{font-size:clamp(19px,2.2vw,23px);max-width:620px;margin:0;line-height:1.45}
+.strip{position:relative;margin-inline:calc(-1*max(5vw,16px));height:clamp(200px,30vw,320px);border-top:2px solid var(--grid2);
+ background-image:linear-gradient(var(--grid2) 1px,transparent 1px),linear-gradient(90deg,var(--grid2) 1px,transparent 1px),linear-gradient(var(--grid) 1px,transparent 1px),linear-gradient(90deg,var(--grid) 1px,transparent 1px);
+ background-size:50px 50px,50px 50px,10px 10px,10px 10px;background-position:-1px -1px}
+.strip svg{position:absolute;inset:0;width:100%;height:100%}
+.strip .trace{fill:none;stroke:var(--red);stroke-width:3;stroke-linejoin:round;stroke-linecap:round}
+.strip .lbl{position:absolute;left:max(5vw,16px);top:14px;font:600 13px Inter,sans-serif;color:var(--red);background:var(--paper);padding:2px 8px;border-radius:4px}
+.strip .lbl2{left:auto;right:max(5vw,16px)}
+.sweep{position:absolute;top:0;bottom:0;width:16%;background:linear-gradient(90deg,transparent,var(--paper));animation:sw 5s linear infinite}
+@keyframes sw{from{left:-16%}to{left:100%}}
+</style>
+
+<script>
+const svg=document.getElementById('ecg')!,tr=document.getElementById('trace')!;
+const beat=[[0,0],[.08,0],[.12,-.08],[.16,0],[.22,0],[.24,.06],[.27,-.95],[.30,.28],[.33,0],[.45,0],[.52,-.16],[.60,0],[1,0]];
+const draw=()=>{
+  const w=svg.clientWidth,h=svg.clientHeight;if(!w)return;
+  svg.setAttribute('viewBox',`0 0 ${w} ${h}`);
+  const bw=Math.max(170,Math.min(260,w/4)),mid=h*.6,amp=h*.62;let d='',x=-bw*.3;
+  while(x<w+bw){for(const [px,py] of beat){d+=(d?'L':'M')+(x+px*bw).toFixed(1)+' '+(mid+py*amp).toFixed(1)}x+=bw}
+  tr.setAttribute('d',d);
+};
+const ro=new ResizeObserver(draw);ro.observe(svg);draw();
+</script>

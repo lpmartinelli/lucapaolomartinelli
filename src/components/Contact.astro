@@ -1,0 +1,25 @@
+<section class="band contact" id="contatti">
+  <div class="wrap">
+    <div>
+      <h2>Contatti</h2>
+      <p>Per corsi, collaborazioni o per parlare di EMSy, scrivimi.</p>
+    </div>
+    <div class="links">
+      <a href="mailto:lucapaolomartinelli@gmail.com"><span>Email<small>lucapaolomartinelli@gmail.com</small></span><span>→</span></a>
+      <a href="https://www.linkedin.com/in/lucapaolomartinelli"><span>LinkedIn<small>linkedin.com/in/lucapaolomartinelli</small></span><span>→</span></a>
+      <a href="https://www.emsy.io/it/about/luca"><span>EMSy<small>emsy.io</small></span><span>→</span></a>
+    </div>
+  </div>
+</section>
+
+<style>
+.contact{background:var(--red);color:#fff}
+.contact .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(24px,5vw,64px);align-items:center}
+.contact p{margin:12px 0 0;font-size:18px;opacity:.92;max-width:44ch}
+.links{display:grid;gap:12px}
+.links a{display:flex;justify-content:space-between;align-items:center;gap:16px;padding:18px 22px;border-radius:12px;background:#fff;color:#151312;text-decoration:none;font-weight:600;min-height:44px}
+.links a small{display:block;font-weight:500;color:#5b5552;font-size:14px;overflow-wrap:anywhere}
+.links a:hover,.links a:focus-visible{outline:3px solid #151312;outline-offset:2px}
+.links a span:last-child{font-size:22px}
+@media(max-width:760px){.contact .wrap{grid-template-columns:minmax(0,1fr)}}
+</style>

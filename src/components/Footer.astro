@@ -1,0 +1,24 @@
+<footer>
+  <div class="wrap">
+    <span>© <span id="y">2026</span> Luca Paolo Martinelli</span>
+    <span>lucapaolomartinelli.it</span>
+    <details id="privacy">
+      <summary>Privacy</summary>
+      <p>Questo sito non usa cookie e non crea profili dei visitatori. Per contare le visite uso Cloudflare Web Analytics, che mi mostra solo statistiche aggregate: pagine viste, sito di provenienza, Paese, tipo di dispositivo e browser, tempi di caricamento.</p>
+      <p>Per funzionare, il sito trasmette dati tecnici, compreso l'indirizzo IP, a GitHub, che ospita le pagine, e a Cloudflare, che elabora le statistiche. Entrambe sono società statunitensi e possono trattare i dati anche fuori dall'Unione europea. Dettagli nelle informative di <a href="https://www.cloudflare.com/privacypolicy/">Cloudflare</a> e <a href="https://docs.github.com/site-policy/privacy-policies/github-general-privacy-statement">GitHub</a>.</p>
+      <p>Titolare del trattamento è Luca Paolo Martinelli. Per domande o per esercitare i tuoi diritti sui dati personali: <a href="mailto:lucapaolomartinelli@gmail.com">lucapaolomartinelli@gmail.com</a>.</p>
+    </details>
+  </div>
+</footer>
+
+<style>
+footer{padding:28px max(5vw,16px);font-size:14px;color:var(--mute);border-top:1px solid var(--line)}
+footer .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
+footer details{flex-basis:100%}
+footer summary{cursor:pointer;width:fit-content;padding-block:6px}
+footer details p{margin:8px 0 0;max-width:72ch}
+</style>
+
+<script>
+document.getElementById('y')!.textContent=String(new Date().getFullYear());
+</script>

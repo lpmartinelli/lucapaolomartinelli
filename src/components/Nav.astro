@@ -1,0 +1,21 @@
+<nav aria-label="Navigazione principale">
+  <div class="wrap">
+    <a class="logo" href="#top"><span>LPM</span>Luca Paolo Martinelli</a>
+    <ul>
+      <li><a href="#chi-sono">Chi sono</a></li>
+      <li><a href="#cosa-faccio">Cosa faccio</a></li>
+      <li><a href="#contatti">Contatti</a></li>
+    </ul>
+  </div>
+</nav>
+
+<style>
+nav{position:sticky;top:0;z-index:5;background:color-mix(in srgb,var(--bg) 92%,transparent);backdrop-filter:blur(8px);border-bottom:1px solid var(--line);padding-inline:max(5vw,16px)}
+nav .wrap{display:flex;align-items:center;justify-content:space-between;gap:16px;min-height:64px}
+nav .logo{font:800 18px Archivo,sans-serif;text-decoration:none;display:flex;align-items:center;gap:10px;flex:none}
+nav .logo span{display:inline-grid;place-items:center;width:34px;height:34px;border-radius:8px;background:var(--red);color:#fff;font-size:14px}
+nav ul{list-style:none;margin:0;padding:0;display:flex;gap:2px}
+nav ul a{display:block;padding:10px 12px;border-radius:8px;text-decoration:none;font-weight:500;font-size:15px;color:var(--mute);white-space:nowrap}
+nav ul a:hover,nav ul a:focus-visible{color:var(--ink);background:var(--card)}
+@media(max-width:620px){nav ul{display:none}}
+</style>
