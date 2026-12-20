@@ -1,4 +1,4 @@
-# Intestazioni di sicurezza: lette da Cloudflare Pages, ignorate da GitHub Pages.
+# Intestazioni di sicurezza: lette da Cloudflare Pages.
 # Se aggiungi risorse esterne (video, mappe, moduli, font), aggiorna la Content-Security-Policy.
 /*
   Content-Security-Policy: default-src 'none'; script-src 'self' https://static.cloudflareinsights.com; style-src 'self'; img-src 'self'; font-src 'self'; connect-src 'self' https://cloudflareinsights.com; base-uri 'none'; form-action 'none'; frame-ancestors 'none'
